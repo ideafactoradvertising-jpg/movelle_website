@@ -109,10 +109,11 @@ export default function Classes() {
 
       <figure className="accessory-feature">
         <img
-          src="/accessories.png"
-          alt="Movelle branded cream and taupe Pilates blocks, ball, mat and ring — concept image"
+          src="/studio/accessories.jpg"
+          alt="Pilates accessories arranged on warmly lit shelves at Movelle Studio"
+          style={{ objectPosition: '50% 45%' }}
         />
-        <figcaption>STUDIO ACCESSORIES · CONCEPT IMAGE</figcaption>
+        <figcaption>STUDIO ACCESSORIES</figcaption>
       </figure>
     </PageShell>
   );
