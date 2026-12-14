@@ -1,0 +1,30 @@
+.studioSection { background: #f0ebe4; }
+.studioHeading { max-width: 760px; margin-bottom: 36px; }
+.studioHeading h2 { font-size: clamp(2.3rem, 4vw, 4.1rem); }
+.studioHeading > p:last-child { max-width: 620px; margin-top: 24px; color: #655d55; }
+.facilities { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.facility { margin: 0; min-width: 0; }
+.facilityPhoto { position: relative; aspect-ratio: 4 / 5; overflow: hidden; background: #eae5de; }
+.facilityPhoto img { object-fit: cover; }
+.facility figcaption { margin-top: 14px; color: #681f2a; font-size: .875rem; line-height: 1.5; }
+.homeDetail { margin: 30px 0 0; }
+.homeDetailImage { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+.contactInterior { margin: 0; padding-top: 0; }
+.contactInteriorPhoto { display: block; width: 100%; height: auto; max-height: 580px; object-fit: cover; object-position: center; }
+.contactInterior figcaption { margin-top: 12px; font-size: .8rem; color: #655d55; }
+.packageFeature { display: grid; grid-template-columns: 1fr 1fr; gap: 8%; align-items: center; background: #eae5de; }
+.packagePhoto { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+.packageFeature h2 { font-size: clamp(2.2rem, 3.6vw, 3.5rem); }
+.packageFeature p:not(:first-child) { margin-top: 22px; color: #655d55; }
+@media (max-width: 1000px) { .facilities { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 760px) {
+  .facilities { gap: 26px 16px; }
+  .studioHeading { margin-bottom: 28px; }
+  .studioHeading > p:last-child { margin-top: 20px; }
+  .facility figcaption { font-size: .8rem; margin-top: 10px; }
+  .facility:last-child { grid-column: 1 / -1; }
+  .facility:last-child .facilityPhoto { aspect-ratio: 3 / 2; }
+  .homeDetail { margin-top: 28px; }
+  .contactInteriorPhoto { max-height: 380px; }
+  .packageFeature { grid-template-columns: 1fr; gap: 28px; }
+}

@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import Image from 'next/image';
+import styles from '@/components/studio-gallery.module.css';
 import PageShell from '@/components/page-shell';
 import RezervPackagesWidget from '@/components/rezerv-packages-widget';
 
@@ -39,6 +41,15 @@ export default function Packages() {
           before purchasing. Need help choosing?{' '}
           <Link href="/contact" style={{ textDecoration: 'underline' }}>Contact our team</Link>.
         </p>
+      </section>
+      <section className={`section ${styles.packageFeature}`}>
+        <Image className={styles.packagePhoto} src="/studio/pilates-detail.jpg" alt="Wooden Pilates apparatus beside the sheer-curtained windows at Movelle Studio" width={1600} height={1200} sizes="(max-width: 760px) 86vw, 40vw" />
+        <div>
+          <p className="eyebrow">YOUR MOVEMENT SPACE</p>
+          <h2>Get to know <em>Movelle.</em></h2>
+          <p>Explore the studio and meet the founders behind your practice.</p>
+          <Link className="text-link" href="/about#studio">Explore the studio <span aria-hidden="true">↗</span></Link>
+        </div>
       </section>
     </PageShell>
   );

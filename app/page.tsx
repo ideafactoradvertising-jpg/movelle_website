@@ -1,5 +1,6 @@
 import ArrowIcon from '@/components/arrow-icon';
 import Image from 'next/image';
+import styles from '@/components/studio-gallery.module.css';
 import Header from '@/components/header';
 import Footer from '@/components/footer';
 import { address, offerings } from '@/components/content';
@@ -41,25 +42,6 @@ const classes = [
     title: 'Yoga',
     text: 'A space to slow down, breathe, stretch, strengthen, and reconnect.',
     tag: 'BALANCE · CONNECTION',
-  },
-];
-
-const benefits = [
-  {
-    title: 'Strength & control',
-    text: 'Practise purposeful movement with an emphasis on strength, stability and control.',
-  },
-  {
-    title: 'Mobility & flexibility',
-    text: 'Explore your range of movement through a considered combination of stretching and strengthening.',
-  },
-  {
-    title: 'Balance & coordination',
-    text: 'Develop a more connected practice through movements that challenge balance and coordination.',
-  },
-  {
-    title: 'Body awareness',
-    text: 'Make time to notice your breath, alignment and the way your body moves.',
   },
 ];
 
@@ -148,39 +130,11 @@ export default function Home() {
           </p>
         </section>
 
-        <section className="pilates-benefits section" id="benefits">
-          <div className="section-heading">
-            <div>
-              <p className="eyebrow">BENEFITS OF PILATES</p>
-              <h2>
-                Movement that supports<br />
-                <em>everyday life.</em>
-              </h2>
-            </div>
-            <p>
-              A practice centred on how you move and how you feel.
-            </p>
-          </div>
-
-                   <div className="benefit-grid">
-            {benefits.map((benefit, index) => (
-              <article key={benefit.title}>
-                <span
-                  className={`benefit-illustration benefit-illustration-${index}`}
-                  aria-hidden="true"
-                />
-                <h3>{benefit.title}</h3>
-                <p>{benefit.text}</p>
-              </article>
-            ))}
-          </div>
-        </section>
-
         <section className="studio" id="studio">
           <div className="studio-photo">
             <Image
-              src="/studio/studio-shelves.jpg"
-              alt="Folded Movelle-branded towels on warmly lit studio shelves"
+              src="/studio/studio-overview.jpg"
+              alt="Rows of Reformers beside illuminated mirrors and sunlit windows at Movelle Studio"
               fill
               sizes="(max-width: 760px) 100vw, 60vw"
               style={{ objectFit: 'cover', objectPosition: '50% 50%' }}
@@ -196,6 +150,9 @@ export default function Home() {
             <a className="text-link" href="/about">
               Get to know us <ArrowIcon />
             </a>
+            <figure className={styles.homeDetail}>
+              <Image className={styles.homeDetailImage} src="/studio/studio-shelves.jpg" alt="Folded Movelle-branded towels and tote bags on warmly lit studio shelves" width={1200} height={900} sizes="(max-width: 760px) 86vw, 30vw" />
+            </figure>
           </div>
         </section>
 
