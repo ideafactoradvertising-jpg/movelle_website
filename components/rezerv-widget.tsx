@@ -7,7 +7,7 @@ const widgetUrl = `${widgetOrigin}/classes?${new URLSearchParams({
   businessId: '5b91da48-911e-4054-95b4-b6cecad69dad',
   businessUrl: 'https://movellestudio.rezerv.co',
   classType: 'Show all',
-  fontFamily: 'Inter',
+  fontFamily: 'Poppins',
   gaEnabled: 'true',
   gaId: 'G-PRX1VVS0TD',
   hideBranding: 'false',
@@ -19,10 +19,9 @@ const widgetUrl = `${widgetOrigin}/classes?${new URLSearchParams({
   scheduleViewTypeOrder: JSON.stringify(['list', 'grid']),
   scheduleViewTypeVisibility: JSON.stringify({ list: true, grid: true }),
   secondaryBackground: '#EAE5DE',
-  showRatings: 'true',
+  showRatings: 'false',
   solidButtonBackground: '#681F2A',
   solidButtonText: '#F5F2EC',
-  subCategory: 'Show all',
   textColor: '#292827',
 })}`;
 
@@ -87,7 +86,7 @@ export default function RezervWidget() {
       height="1080"
       style={{ display: 'block', border: 0, width: '100%', height: 1080 }}
       data-hide-branding="false"
-      data-show-ratings="true"
+      data-show-ratings="false"
     />
   );
 }
