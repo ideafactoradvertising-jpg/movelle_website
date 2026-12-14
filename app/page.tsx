@@ -73,8 +73,8 @@ export default function Home() {
       <main id="main">
         <section className="hero" id="home">
           <Image
-            src="/hero-warm.png"
-            alt="Movelle studio concept with branded silver reformers and taupe upholstery"
+            src="/studio/reformers.jpg"
+            alt="Movelle-branded Reformer with cream frame and taupe upholstery at the Makati studio"
             fill
             priority
             sizes="100vw"
@@ -181,14 +181,14 @@ export default function Home() {
           <div className="studio-photo">
             <StudioScene kind="reception" />
             <span className="image-caption">
-              STUDIO INSPIRATION · CONCEPT IMAGE
+              INSIDE MOVELLE STUDIO
             </span>
           </div>
           <div className="studio-copy">
             <p className="eyebrow">THE STUDIO</p>
             <h2>Your space to <em>reset.</em></h2>
             <p>
-              Warmth, light and room to breathe. A thoughtfully imagined
+              Warmth, light and room to breathe. A thoughtfully designed
               space for movement, connection and a welcome pause in your day.
             </p>
             <a className="text-link" href="/about">
