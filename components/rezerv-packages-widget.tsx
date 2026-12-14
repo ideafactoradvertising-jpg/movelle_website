@@ -6,7 +6,7 @@ const widgetOrigin = 'https://widgets.rezerv.co';
 const widgetUrl = `${widgetOrigin}/packages?${new URLSearchParams({
   businessId: '5b91da48-911e-4054-95b4-b6cecad69dad',
   businessUrl: 'https://movellestudio.rezerv.co',
-  fontFamily: 'Inter',
+  fontFamily: 'Poppins',
   gaEnabled: 'true',
   gaId: 'G-PRX1VVS0TD',
   hideBranding: 'false',
@@ -17,7 +17,7 @@ const widgetUrl = `${widgetOrigin}/packages?${new URLSearchParams({
   scheduleViewType: 'list',
   scheduleViewTypeOrder: JSON.stringify(['list', 'grid']),
   scheduleViewTypeVisibility: JSON.stringify({ list: true, grid: true }),
-  secondaryBackground: '#EAE5DE',
+  secondaryBackground: '#FFFFFF',
   showPrice: 'true',
   showRatings: 'true',
   solidButtonBackground: '#681F2A',
