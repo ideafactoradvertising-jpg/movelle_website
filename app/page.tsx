@@ -1,6 +1,6 @@
 import ArrowIcon from '@/components/arrow-icon';
 import Image from 'next/image';
-import styles from '@/components/studio-gallery.module.css';
+import homeStudio from '@/components/home-studio.module.css';
 import Header from '@/components/header';
 import Footer from '@/components/footer';
 import { address, offerings } from '@/components/content';
@@ -130,16 +130,7 @@ export default function Home() {
           </p>
         </section>
 
-        <section className="studio" id="studio">
-          <div className="studio-photo">
-            <Image
-              src="/studio/studio-overview.jpg"
-              alt="Rows of Reformers beside illuminated mirrors and sunlit windows at Movelle Studio"
-              fill
-              sizes="(max-width: 760px) 100vw, 60vw"
-              style={{ objectFit: 'cover', objectPosition: '50% 50%' }}
-            />
-          </div>
+        <section className={`studio ${homeStudio.layout}`} id="studio">
           <div className="studio-copy">
             <p className="eyebrow">THE STUDIO</p>
             <h2>Your space to <em>reset.</em></h2>
@@ -150,9 +141,15 @@ export default function Home() {
             <a className="text-link" href="/about">
               Get to know us <ArrowIcon />
             </a>
-            <figure className={styles.homeDetail}>
-              <Image className={styles.homeDetailImage} src="/studio/studio-shelves.jpg" alt="Folded Movelle-branded towels and tote bags on warmly lit studio shelves" width={1200} height={900} sizes="(max-width: 760px) 86vw, 30vw" />
-            </figure>
+          </div>
+          <div className="studio-photo">
+            <Image
+              src="/studio/studio-shelves.jpg"
+              alt="Folded Movelle-branded towels and tote bags on warmly lit studio shelves"
+              fill
+              sizes="(max-width: 760px) 100vw, 55vw"
+              style={{ objectFit: 'cover', objectPosition: '50% 50%' }}
+            />
           </div>
         </section>
 

@@ -1,0 +1,5 @@
+.layout { grid-template-columns: 1fr 1.2fr; }
+
+@media (max-width: 760px) {
+  .layout { grid-template-columns: 1fr; }
+}
