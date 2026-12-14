@@ -4,7 +4,6 @@ import Header from '@/components/header';
 import Footer from '@/components/footer';
 import { address, offerings } from '@/components/content';
 import { getRezervClassLink } from '@/components/rezerv-links';
-import StudioScene from '@/components/studio-scene';
 
 const classes = [
   {
@@ -179,10 +178,13 @@ export default function Home() {
 
         <section className="studio" id="studio">
           <div className="studio-photo">
-            <StudioScene kind="reception" />
-            <span className="image-caption">
-              INSIDE MOVELLE STUDIO
-            </span>
+            <Image
+              src="/studio/studio-shelves.jpg"
+              alt="Folded Movelle-branded towels on warmly lit studio shelves"
+              fill
+              sizes="(max-width: 760px) 100vw, 60vw"
+              style={{ objectFit: 'cover', objectPosition: '50% 50%' }}
+            />
           </div>
           <div className="studio-copy">
             <p className="eyebrow">THE STUDIO</p>
