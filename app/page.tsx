@@ -68,8 +68,8 @@ export default function Home() {
               A boutique Pilates studio in Makati, with thoughtful guidance
               and personal attention.
             </p>
-            <a className="button" href="/schedule">
-              View schedule <ArrowIcon />
+            <a className="button" href="/book-a-class">
+              Explore classes <ArrowIcon />
             </a>
           </div>
         </section>
