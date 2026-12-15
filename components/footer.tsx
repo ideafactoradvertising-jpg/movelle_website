@@ -33,7 +33,7 @@ export default function Footer() {
           </a>
         </section>
 
-        <section className="footer-reach">
+        <section className="footer-reach" style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: 12, minWidth: 0 }}>
           <h2>Get in touch</h2>
           <a
             className="footer-detail-link"
@@ -49,12 +49,13 @@ export default function Footer() {
         <span>© {new Date().getFullYear()} Movelle Studio</span>
 
         <nav
-          aria-label="Website policies"
+          aria-label="Website links and policies"
           style={{ display: 'flex', flexWrap: 'wrap', gap: '12px 24px' }}
         >
-          <a href={rezervAccountUrl} target="_blank" rel="noopener noreferrer">Manage bookings on Rezerv</a>
+          <Link href="/about">About</Link>
+          <a href={rezervAccountUrl} target="_blank" rel="noopener noreferrer">Manage bookings</a>
           <Link href="/privacy-policy">Privacy Policy</Link>
-          <Link href="/booking-terms">Booking &amp; Cancellation Terms</Link>
+          <Link href="/booking-terms">Booking Terms</Link>
         </nav>
       </div>
     </footer>
