@@ -3,7 +3,7 @@ import Image from 'next/image';
 import homeStudio from '@/components/home-studio.module.css';
 import Header from '@/components/header';
 import Footer from '@/components/footer';
-import { address, offerings } from '@/components/content';
+import { address } from '@/components/content';
 import { getRezervClassLink } from '@/components/rezerv-links';
 
 const classes = [
@@ -68,8 +68,8 @@ export default function Home() {
               A boutique Pilates studio in Makati, with thoughtful guidance
               and personal attention.
             </p>
-            <a className="button" href="/classes">
-              Explore classes <ArrowIcon />
+            <a className="button" href="/schedule">
+              View schedule <ArrowIcon />
             </a>
           </div>
         </section>
@@ -124,8 +124,8 @@ export default function Home() {
           </div>
 
           <p className="draft-note">
-            <a href="/classes">
-              Explore {offerings.length - classes.length} more classes &amp; experiences →
+            <a href="/schedule">
+              View the full schedule →
             </a>
           </p>
         </section>
@@ -186,7 +186,7 @@ export default function Home() {
                   attachments for supported movement. Mat Pilates is practised
                   on a mat, using body weight and sometimes small accessories.
                 </p>
-                <a href="/classes">Explore our classes →</a>
+                <a href="/schedule">View the schedule →</a>
               </div>
             </details>
 
