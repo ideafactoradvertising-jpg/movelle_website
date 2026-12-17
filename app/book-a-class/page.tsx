@@ -41,7 +41,7 @@ export default function Book() {
           <p className="eyebrow">WE’RE HERE TO HELP</p>
           <h2>Not sure where <em>to start?</em></h2>
           <p>Tell us about your experience and what you are looking for. We can help you choose a practice and understand which package applies to your preferred class.</p>
-          <a className="text-link" href="mailto:hello@movelle.ph?subject=Help%20choosing%20a%20class">Ask our team <ArrowIcon /></a>
+          <a className="text-link" href="https://wa.me/639458062917" target="_blank" rel="noopener noreferrer">Ask our team <ArrowIcon /></a>
           <p>Already have a booking? Open Rezerv, select My Bookings and sign in with the account you used to reserve your session.</p>
           <a className="text-link" href={rezervAccountUrl} target="_blank" rel="noopener noreferrer">Open Rezerv <ArrowIcon /></a>
         </article>
